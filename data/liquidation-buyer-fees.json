@@ -1,0 +1,74 @@
+[
+  {
+    "site": "B-Stock Supply",
+    "buyer_fee": "10% buyer’s premium on every auction.",
+    "note": "If the seller arranges shipping, a flat rate is added.",
+    "payment_due": "2 business days after the auction closes, by wire.",
+    "claim_window": "5 business days from delivery.",
+    "checked": "2026-12-23",
+    "source": "https://bstock.com/supplystore/how-to-buy/ https://bstock.com/faq/buyer-faq/disputes/how-long-do-i-have-to-file-a-dispute-on-supply/"
+  },
+  {
+    "site": "Liquidation.com",
+    "buyer_fee": "5% to 10% buyer’s premium, set by seller and listing.",
+    "note": "Paying late costs 15% of the lot price or $200, whichever is more.",
+    "payment_due": "2 business days after the auction closes.",
+    "claim_window": "3 business days after delivery, if the site arranged the shipping.",
+    "checked": "2026-12-23",
+    "source": "https://www.liquidation.com/c/HowToCalculateAuctionCosts https://www.liquidation.com/c/buyer/index.html"
+  },
+  {
+    "site": "GovDeals",
+    "buyer_fee": "Set by each auction. Any buyer’s premium is shown in the bid box.",
+    "note": "Each agency selling there writes its own terms. The deadlines here are for GovDeals’ own sales.",
+    "payment_due": "5 business days after the auction closes.",
+    "claim_window": "Before you take the item away. After that the sale is final.",
+    "checked": "2026-12-23",
+    "source": "https://www.govdeals.com/en/content/termsandconditions/1?companyName=GovDeals"
+  },
+  {
+    "site": "Direct Liquidation",
+    "buyer_fee": "3% on credit card payments. Its terms name no buyer’s premium.",
+    "note": "",
+    "payment_due": "1 business day after the deal.",
+    "claim_window": "Normally 5 business days after receipt. Arrange your own shipping and you give up the right to dispute.",
+    "checked": "2026-12-23",
+    "source": "https://help.directliquidation.com/hc/en-us/articles/360045571132-Are-there-any-fees-associated-with-the-different-payment-methods https://www.directliquidation.com/terms"
+  },
+  {
+    "site": "Via Trading",
+    "buyer_fee": "3% on credit card and PayPal payments.",
+    "note": "If an auction has a buyer’s premium, the listing shows it.",
+    "payment_due": "48 hours after the order is confirmed.",
+    "claim_window": "7 days after you receive it.",
+    "checked": "2026-12-23",
+    "source": "https://www.viatrading.com/how-it-works/payment-options https://viatrading.com/mpa"
+  },
+  {
+    "site": "Walmart on B-Stock",
+    "buyer_fee": "Its purchase terms name no buyer’s premium.",
+    "note": "Win and don’t pay, and getting your account back costs $100 to $1,000.",
+    "payment_due": "2 business days after the winning email.",
+    "claim_window": "5 calendar days after the load leaves Walmart’s site.",
+    "checked": "2026-12-23",
+    "source": "https://docserv.bstock.com/v1/documents/665627b20cf8b3936343004b"
+  },
+  {
+    "site": "888 Lots",
+    "buyer_fee": "Its FAQ names no buyer’s premium.",
+    "note": "Lots ship at a flat $12 a box.",
+    "payment_due": "No penalty for paying late.",
+    "claim_window": "3 business days after you receive it, for shortages and shipping errors.",
+    "checked": "2026-12-23",
+    "source": "https://888lots.com/pages/faq https://888lots.com/pages/return-policy"
+  },
+  {
+    "site": "PalletFly",
+    "buyer_fee": "Its FAQ names no buyer’s premium.",
+    "note": "Its warehouse can charge for prep and labels.",
+    "payment_due": "Not stated in its FAQ.",
+    "claim_window": "30 days from delivery, with proof within 7 days of opening the claim.",
+    "checked": "2026-12-23",
+    "source": "https://www.palletfly.com/article/customer-faq"
+  }
+]

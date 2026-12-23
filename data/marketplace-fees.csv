@@ -1,0 +1,61 @@
+marketplace,item_price_usd,buyer_shipping_usd,total_fees_usd,take_rate_pct_of_item_price,fee_lines,checked,source
+eBay,10.00,8.00,2.85,28.50,Final value fee (13.6% of the total): 2.45; Per-order fee: 0.40,2026-11-28,https://www.ebay.com/help/selling-fees/selling/selling-fees?id=4822
+eBay,25.00,8.00,4.89,19.56,Final value fee (13.6% of the total): 4.49; Per-order fee: 0.40,2026-11-28,https://www.ebay.com/help/selling-fees/selling/selling-fees?id=4822
+eBay,50.00,8.00,8.29,16.58,Final value fee (13.6% of the total): 7.89; Per-order fee: 0.40,2026-11-28,https://www.ebay.com/help/selling-fees/selling/selling-fees?id=4822
+eBay,100.00,8.00,15.09,15.09,Final value fee (13.6% of the total): 14.69; Per-order fee: 0.40,2026-11-28,https://www.ebay.com/help/selling-fees/selling/selling-fees?id=4822
+eBay,250.00,8.00,35.49,14.20,Final value fee (13.6% of the total): 35.09; Per-order fee: 0.40,2026-11-28,https://www.ebay.com/help/selling-fees/selling/selling-fees?id=4822
+Poshmark,10.00,8.00,2.95,29.50,Commission (flat $2.95): 2.95,2026-11-28,https://poshmark.com/fee_policy
+Poshmark,25.00,8.00,5.00,20.00,Commission (20%): 5.00,2026-11-28,https://poshmark.com/fee_policy
+Poshmark,50.00,8.00,10.00,20.00,Commission (20%): 10.00,2026-11-28,https://poshmark.com/fee_policy
+Poshmark,100.00,8.00,20.00,20.00,Commission (20%): 20.00,2026-11-28,https://poshmark.com/fee_policy
+Poshmark,250.00,8.00,50.00,20.00,Commission (20%): 50.00,2026-11-28,https://poshmark.com/fee_policy
+Mercari,10.00,8.00,1.80,18.00,Selling fee (10% of item and shipping): 1.80,2026-11-28,https://www.mercari.com/us/help_center/article/169/
+Mercari,25.00,8.00,3.30,13.20,Selling fee (10% of item and shipping): 3.30,2026-11-28,https://www.mercari.com/us/help_center/article/169/
+Mercari,50.00,8.00,5.80,11.60,Selling fee (10% of item and shipping): 5.80,2026-11-28,https://www.mercari.com/us/help_center/article/169/
+Mercari,100.00,8.00,10.80,10.80,Selling fee (10% of item and shipping): 10.80,2026-11-28,https://www.mercari.com/us/help_center/article/169/
+Mercari,250.00,8.00,25.80,10.32,Selling fee (10% of item and shipping): 25.80,2026-11-28,https://www.mercari.com/us/help_center/article/169/
+Depop,10.00,8.00,1.04,10.40,Payment processing (3.3% + $0.45): 1.04,2026-11-28,https://depophelp.zendesk.com/hc/en-gb/articles/360001791127
+Depop,25.00,8.00,1.54,6.16,Payment processing (3.3% + $0.45): 1.54,2026-11-28,https://depophelp.zendesk.com/hc/en-gb/articles/360001791127
+Depop,50.00,8.00,2.36,4.72,Payment processing (3.3% + $0.45): 2.36,2026-11-28,https://depophelp.zendesk.com/hc/en-gb/articles/360001791127
+Depop,100.00,8.00,4.01,4.01,Payment processing (3.3% + $0.45): 4.01,2026-11-28,https://depophelp.zendesk.com/hc/en-gb/articles/360001791127
+Depop,250.00,8.00,8.96,3.58,Payment processing (3.3% + $0.45): 8.96,2026-11-28,https://depophelp.zendesk.com/hc/en-gb/articles/360001791127
+Whatnot,10.00,8.00,1.62,16.20,Commission (8% of the item): 0.80; Payment processing (2.9% + $0.30): 0.82,2026-11-28,https://help.whatnot.com/hc/en-us/articles/4847069165965
+Whatnot,25.00,8.00,3.26,13.04,Commission (8% of the item): 2.00; Payment processing (2.9% + $0.30): 1.26,2026-11-28,https://help.whatnot.com/hc/en-us/articles/4847069165965
+Whatnot,50.00,8.00,5.98,11.96,Commission (8% of the item): 4.00; Payment processing (2.9% + $0.30): 1.98,2026-11-28,https://help.whatnot.com/hc/en-us/articles/4847069165965
+Whatnot,100.00,8.00,11.43,11.43,Commission (8% of the item): 8.00; Payment processing (2.9% + $0.30): 3.43,2026-11-28,https://help.whatnot.com/hc/en-us/articles/4847069165965
+Whatnot,250.00,8.00,27.78,11.11,Commission (8% of the item): 20.00; Payment processing (2.9% + $0.30): 7.78,2026-11-28,https://help.whatnot.com/hc/en-us/articles/4847069165965
+Etsy,10.00,8.00,2.16,21.60,Listing fee: 0.20; Transaction fee (6.5% of item and shipping): 1.17; Payment processing (3% + $0.25): 0.79,2026-11-28,https://help.etsy.com/hc/articles/115015628847
+Etsy,25.00,8.00,3.59,14.36,Listing fee: 0.20; Transaction fee (6.5% of item and shipping): 2.15; Payment processing (3% + $0.25): 1.24,2026-11-28,https://help.etsy.com/hc/articles/115015628847
+Etsy,50.00,8.00,5.96,11.92,Listing fee: 0.20; Transaction fee (6.5% of item and shipping): 3.77; Payment processing (3% + $0.25): 1.99,2026-11-28,https://help.etsy.com/hc/articles/115015628847
+Etsy,100.00,8.00,10.71,10.71,Listing fee: 0.20; Transaction fee (6.5% of item and shipping): 7.02; Payment processing (3% + $0.25): 3.49,2026-11-28,https://help.etsy.com/hc/articles/115015628847
+Etsy,250.00,8.00,24.96,9.98,Listing fee: 0.20; Transaction fee (6.5% of item and shipping): 16.77; Payment processing (3% + $0.25): 7.99,2026-11-28,https://help.etsy.com/hc/articles/115015628847
+Amazon,10.00,8.00,2.79,27.90,Per-item fee (Individual plan): 0.99; Referral fee (10% of the total): 1.80,2026-11-28,https://sell.amazon.com/pricing
+Amazon,25.00,8.00,6.60,26.40,Per-item fee (Individual plan): 0.99; Referral fee (17% of the total): 5.61,2026-11-28,https://sell.amazon.com/pricing
+Amazon,50.00,8.00,10.85,21.70,Per-item fee (Individual plan): 0.99; Referral fee (17% of the total): 9.86,2026-11-28,https://sell.amazon.com/pricing
+Amazon,100.00,8.00,19.35,19.35,Per-item fee (Individual plan): 0.99; Referral fee (17% of the total): 18.36,2026-11-28,https://sell.amazon.com/pricing
+Amazon,250.00,8.00,44.85,17.94,Per-item fee (Individual plan): 0.99; Referral fee (17% of the total): 43.86,2026-11-28,https://sell.amazon.com/pricing
+Walmart Marketplace,10.00,8.00,1.80,18.00,Referral fee (10% of the total): 1.80,2026-11-28,https://marketplace.walmart.com/pricing/
+Walmart Marketplace,25.00,8.00,4.95,19.80,Referral fee (15% of the total): 4.95,2026-11-28,https://marketplace.walmart.com/pricing/
+Walmart Marketplace,50.00,8.00,8.70,17.40,Referral fee (15% of the total): 8.70,2026-11-28,https://marketplace.walmart.com/pricing/
+Walmart Marketplace,100.00,8.00,16.20,16.20,Referral fee (15% of the total): 16.20,2026-11-28,https://marketplace.walmart.com/pricing/
+Walmart Marketplace,250.00,8.00,38.70,15.48,Referral fee (15% of the total): 38.70,2026-11-28,https://marketplace.walmart.com/pricing/
+TikTok Shop,10.00,8.00,1.08,10.80,Referral fee (6% of item and shipping): 1.08,2026-11-28,https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682
+TikTok Shop,25.00,8.00,1.98,7.92,Referral fee (6% of item and shipping): 1.98,2026-11-28,https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682
+TikTok Shop,50.00,8.00,3.48,6.96,Referral fee (6% of item and shipping): 3.48,2026-11-28,https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682
+TikTok Shop,100.00,8.00,6.48,6.48,Referral fee (6% of item and shipping): 6.48,2026-11-28,https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682
+TikTok Shop,250.00,8.00,15.48,6.19,Referral fee (6% of item and shipping): 15.48,2026-11-28,https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682
+Vinted,10.00,8.00,0.00,0.00,,2026-11-28,https://www.vinted.com/pricelist
+Vinted,25.00,8.00,0.00,0.00,,2026-11-28,https://www.vinted.com/pricelist
+Vinted,50.00,8.00,0.00,0.00,,2026-11-28,https://www.vinted.com/pricelist
+Vinted,100.00,8.00,0.00,0.00,,2026-11-28,https://www.vinted.com/pricelist
+Vinted,250.00,8.00,0.00,0.00,,2026-11-28,https://www.vinted.com/pricelist
+Kidizen,10.00,8.00,2.15,21.50,Marketplace fee (12% + $0.95): 2.15,2026-11-28,https://about.kidizen.com/fee/
+Kidizen,25.00,8.00,3.95,15.80,Marketplace fee (12% + $0.95): 3.95,2026-11-28,https://about.kidizen.com/fee/
+Kidizen,50.00,8.00,6.95,13.90,Marketplace fee (12% + $0.95): 6.95,2026-11-28,https://about.kidizen.com/fee/
+Kidizen,100.00,8.00,12.95,12.95,Marketplace fee (12% + $0.95): 12.95,2026-11-28,https://about.kidizen.com/fee/
+Kidizen,250.00,8.00,30.95,12.38,Marketplace fee (12% + $0.95): 30.95,2026-11-28,https://about.kidizen.com/fee/
+Shopify (own store),10.00,8.00,0.82,8.20,Card processing (2.9% + $0.30): 0.82,2026-11-28,https://www.shopify.com/pricing
+Shopify (own store),25.00,8.00,1.26,5.04,Card processing (2.9% + $0.30): 1.26,2026-11-28,https://www.shopify.com/pricing
+Shopify (own store),50.00,8.00,1.98,3.96,Card processing (2.9% + $0.30): 1.98,2026-11-28,https://www.shopify.com/pricing
+Shopify (own store),100.00,8.00,3.43,3.43,Card processing (2.9% + $0.30): 3.43,2026-11-28,https://www.shopify.com/pricing
+Shopify (own store),250.00,8.00,7.78,3.11,Card processing (2.9% + $0.30): 7.78,2026-11-28,https://www.shopify.com/pricing
