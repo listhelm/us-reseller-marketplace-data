@@ -158,6 +158,16 @@ In Claude Code:
 
 For other agents, copy the folders in [skills](skills) into the agent's skills folder. The scripts need Python 3 and nothing else.
 
+### Or connect it over MCP
+
+ListHelm runs a free, read-only MCP server with the same subject: fee calculators for eBay, Poshmark, Mercari, Depop, Etsy, Whatnot, StockX and more, in the US and abroad, and the steps for a resale certificate in each state. No account or key.
+
+```
+claude mcp add --transport http listhelm-reseller https://listhelm.com/mcp/reseller
+```
+
+Other apps that take a remote MCP server need only the address, `https://listhelm.com/mcp/reseller`. Its tools are `list_fee_calculators`, `calculate_fees` and `get_resale_certificate`. Documentation: https://listhelm.com/mcp-server
+
 ## Corrections
 
 Marketplaces change fees often. Open an issue with a link to the official page and we'll update the row and its date.
