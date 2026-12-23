@@ -141,14 +141,22 @@ Data: [CSV](data/resale-certificates-by-state.csv), [JSON](data/resale-certifica
 
 ## Use it in Claude or another AI agent
 
-The same numbers come as an agent skill: ask "what will I keep if this sells for $50 on eBay or Poshmark?" and the agent runs the fee rules instead of guessing. In Claude Code:
+The data also comes as three agent skills, so an agent runs the rules instead of guessing:
+
+| Skill | Ask it |
+| --- | --- |
+| [marketplace-seller-fees](skills/marketplace-seller-fees/SKILL.md) | "What will I keep if this sells for $50 on eBay or Poshmark?" |
+| [resale-certificate-by-state](skills/resale-certificate-by-state/SKILL.md) | "What do I need to buy inventory tax free in Texas?" |
+| [liquidation-pallet-profit](skills/liquidation-pallet-profit/SKILL.md) | "What's the most I should bid on this pallet?" |
+
+In Claude Code:
 
 ```
 /plugin marketplace add listhelm/us-reseller-marketplace-data
 /plugin install reseller-fees@listhelm
 ```
 
-For other agents, copy [skills/marketplace-seller-fees](skills/marketplace-seller-fees) into the agent's skills folder. It has [instructions](skills/marketplace-seller-fees/SKILL.md), a small Python [fee calculator](skills/marketplace-seller-fees/scripts/seller_fees.py) and the [tables](skills/marketplace-seller-fees/references/after-the-sale.md) on this page.
+For other agents, copy the folders in [skills](skills) into the agent's skills folder. The scripts need Python 3 and nothing else.
 
 ## Corrections
 

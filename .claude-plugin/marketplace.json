@@ -6,12 +6,12 @@
     {
       "name": "reseller-fees",
       "source": "./",
-      "description": "Work out and compare seller fees on eBay, Poshmark, Mercari, Depop, Whatnot, Etsy, Amazon and more, with refund, chargeback, ad and payout costs.",
-      "version": "1.0.0",
+      "description": "Seller fees on eBay, Poshmark, Mercari, Depop, Whatnot, Etsy, Amazon and more, resale certificates by state, and liquidation pallet profit.",
+      "version": "1.1.0",
       "homepage": "https://listhelm.com/research/marketplace-fees",
       "repository": "https://github.com/listhelm/us-reseller-marketplace-data",
       "license": "CC-BY-4.0",
-      "keywords": ["reselling", "ebay", "poshmark", "mercari", "depop", "whatnot", "etsy", "seller-fees"]
+      "keywords": ["reselling", "ebay", "poshmark", "mercari", "depop", "whatnot", "etsy", "seller-fees", "resale-certificate", "liquidation"]
     }
   ]
 }
