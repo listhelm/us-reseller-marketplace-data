@@ -1,0 +1,84 @@
+[
+  {
+    "marketplace": "Poshmark",
+    "fast_payout": "35¢ to PayPal or Venmo, or $2 to a debit card.",
+    "fast_note": "All three take 30 minutes or less. The debit card way tops out at $1,000 a day.",
+    "free_payout": "Direct deposit, 2 to 3 business days. A mailed check is free too, and takes 2 weeks.",
+    "sources": [
+      "https://support.poshmark.com/s/article/redemption-options?language=en_US",
+      "https://support.poshmark.com/s/article/redeem-your-earnings-via-Instant-Transfer?language=en_US"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "eBay",
+    "fast_payout": "$2 for each express payout.",
+    "fast_note": "It usually lands within 30 minutes, weekends included. Not every bank works with it.",
+    "free_payout": "The regular payout to your bank, on the schedule you pick.",
+    "sources": [
+      "https://www.ebay.com/sellercenter/payments-and-fees/express-payouts"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Mercari",
+    "fast_payout": "$3 for each Instant Pay.",
+    "fast_note": "Up to 30 minutes, once a day, and no more than $600 a month.",
+    "free_payout": "Direct deposit, up to 5 business days. A rejected one costs $2, so check your bank details first.",
+    "sources": [
+      "https://www.mercari.com/us/help_center/article/6004/"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Etsy",
+    "fast_payout": "1% of the transfer, from 25¢ to $1.",
+    "fast_note": "Only some US sellers have it so far. It moves $25 to $500, once a day.",
+    "free_payout": "The regular deposit: daily, weekly, every two weeks or monthly.",
+    "sources": [
+      "https://help.etsy.com/hc/articles/360046998234"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "TikTok Shop",
+    "fast_payout": "0.5% to 1% of the money you get early.",
+    "fast_note": "Early Settlement pays you once the order ships. Your shop has to be 6 months old. You don’t get the fee back if the order is returned.",
+    "free_payout": "Waiting for the regular settlement.",
+    "sources": [
+      "https://seller-us.tiktok.com/university/essay?knowledge_id=4581682470192927"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Depop",
+    "fast_payout": "No quick way on its US page.",
+    "fast_note": "",
+    "free_payout": "A withdrawal to your bank, up to 5 days. The page lists no fee.",
+    "sources": [
+      "https://depophelp.zendesk.com/hc/en-gb/articles/9057092334865-How-do-I-get-paid-US"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Vinted",
+    "fast_payout": "No quick way on its page.",
+    "fast_note": "",
+    "free_payout": "A withdrawal to your bank, up to 5 business days. The page lists no fee.",
+    "sources": [
+      "https://www.vinted.com/help/68-how-to-withdraw-earnings"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Whatnot",
+    "fast_payout": "No quick way on its page.",
+    "fast_note": "Early Payout is different: once you qualify, the money reaches your balance when you make the label.",
+    "free_payout": "A bank payout, 1 to 4 business days. The page lists no fee.",
+    "sources": [
+      "https://help.whatnot.com/hc/en-us/articles/360061604191-Understand-the-earnings-payout-timeline",
+      "https://help.whatnot.com/hc/en-us/articles/4417983584141-Early-Payout-Program"
+    ],
+    "checked": "2026-12-23"
+  }
+]

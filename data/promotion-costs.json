@@ -1,0 +1,84 @@
+[
+  {
+    "marketplace": "eBay",
+    "cost": "You pick an ad rate, from 2% of the sale up.",
+    "cost_note": "It’s worked out on the whole sale, shipping and tax included. Priority ads charge for each click instead.",
+    "when_charged": "Only when the item sells within 30 days of a click on the ad.",
+    "sources": [
+      "https://www.ebay.com/help/selling/listings/promoted-listings-overview/promoted-listings-standard?id=4164",
+      "https://www.ebay.com/sellercenter/growth/ebay-advertising/promoted-listings"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Depop",
+    "cost": "12% of the item price.",
+    "cost_note": "It’s 12% of the shipping too, if you arrange your own.",
+    "when_charged": "Only when someone sees, likes or opens the boosted listing and buys it within 28 days. Turning the boost off doesn’t cancel that.",
+    "sources": [
+      "https://depophelp.zendesk.com/hc/en-gb/articles/10110299060753-Boosted-Listings"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Etsy",
+    "cost": "Etsy Ads: a price per click, from $1 a day.",
+    "cost_note": "Offsite Ads: 15% of the order, or 12% once your shop has made $10,000 in a year. Never more than $100 an order.",
+    "when_charged": "Offsite Ads charge when someone buys within 30 days of clicking. After $10,000 in a year, you can’t turn them off.",
+    "sources": [
+      "https://help.etsy.com/hc/en-us/articles/360033701174-How-to-Set-Up-and-Manage-an-Etsy-Ads-Campaign",
+      "https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Poshmark",
+    "cost": "A price per click, up to the weekly budget you set.",
+    "cost_note": "",
+    "when_charged": "Each time someone opens the listing, likes it or adds it to a bundle, sold or not.",
+    "sources": [
+      "https://poshmark.com/promoted-closet/terms"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Mercari",
+    "cost": "No fee listed. You pay with a lower price.",
+    "cost_note": "",
+    "when_charged": "Promote moves the item up when you cut at least 5%, once every 24 hours. The cut is permanent.",
+    "sources": [
+      "https://www.mercari.com/us/help_center/article/347/"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Vinted",
+    "cost": "A price for 7 days, shown at checkout.",
+    "cost_note": "It goes up with how many items you have and what they’re worth.",
+    "when_charged": "You pay up front for Showcase, sold or not. You need at least 5 items listed.",
+    "sources": [
+      "https://www.vinted.com/help/452-using-closet-spotlight"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Whatnot",
+    "cost": "An hourly budget you set, or a bid for a boost of up to 15 minutes.",
+    "cost_note": "",
+    "when_charged": "You’re billed after the show ends, for the time or views you got.",
+    "sources": [
+      "https://help.whatnot.com/hc/en-us/articles/34443991672589-Promote-Tools"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "OfferUp",
+    "cost": "A price for 1 or 3 days, shown in the app.",
+    "cost_note": "",
+    "when_charged": "You pay up front, sold or not. There’s a subscription for 30 days or more.",
+    "sources": [
+      "https://help.offerup.com/hc/en-us/articles/360031994412-Promote-your-items"
+    ],
+    "checked": "2026-12-23"
+  }
+]

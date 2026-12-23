@@ -1,0 +1,93 @@
+[
+  {
+    "marketplace": "eBay",
+    "fee": "$20, plus sales tax.",
+    "fee_note": "You don’t pay it if you win, or if eBay’s seller protection covers the order.",
+    "rule": "You have 5 days to accept or fight it. Tracking has to show it was delivered, and orders of $750 or more need a signature.",
+    "sources": [
+      "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "https://www.ebay.com/help/policies/selling-policies/payment-dispute-seller-protections?id=5293"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Facebook Marketplace",
+    "fee": "$20.",
+    "fee_note": "You don’t pay it if you win. Facebook holds the fee and the order’s money until it’s settled.",
+    "rule": "You have 10 days to answer. This is for orders paid through Facebook checkout.",
+    "sources": [
+      "https://www.facebook.com/legal/checkout_terms"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Shopify",
+    "fee": "$15, on Shopify Payments.",
+    "fee_note": "You get it back if you win.",
+    "rule": "The bank takes the money and the fee from you when the dispute opens. You usually have 7 to 21 days to send proof.",
+    "sources": [
+      "https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "TikTok Shop",
+    "fee": "$10 to fight it, plus tax.",
+    "fee_note": "You pay it even if you win.",
+    "rule": "You have 7 days to answer. TikTok pays for the ones banks mark “Unauthorized Payment”, unless it finds suspicious activity.",
+    "sources": [
+      "https://seller-us.tiktok.com/university/essay?knowledge_id=7989055607670570&lang=en"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Grailed",
+    "fee": "Whatever the payment processor charges.",
+    "fee_note": "Grailed’s terms let it pass that fee on to you, and don’t name an amount.",
+    "rule": "You owe the buyer a full refund, shipping included.",
+    "sources": [
+      "https://www.grailed.com/about/terms"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Walmart Marketplace",
+    "fee": "No fee listed.",
+    "fee_note": "",
+    "rule": "Walmart pays for card fraud. You pay for the rest, and you can’t appeal.",
+    "sources": [
+      "https://marketplacelearn.walmart.com/guides/Policies%20&%20standards/Orders%20&%20returns/Credit-Card-Chargeback-policy"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Amazon",
+    "fee": "No fee listed.",
+    "fee_note": "",
+    "rule": "Amazon handles stolen-card claims. You pay when the item never arrived or came damaged. You have 7 days to answer.",
+    "sources": [
+      "https://sell.amazon.com/blog/chargebacks"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Etsy",
+    "fee": "No fee listed.",
+    "fee_note": "",
+    "rule": "Etsy answers the bank for you, but it can take the money back from you. Send what it asks for within 5 days.",
+    "sources": [
+      "https://www.etsy.com/legal/etsy-payments/"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "marketplace": "Whatnot",
+    "fee": "No fee listed.",
+    "fee_note": "",
+    "rule": "Whatnot deals with the bank for you. It may still split a refund with you when it isn’t clear who’s at fault.",
+    "sources": [
+      "https://trust.whatnot.com/seller-protection"
+    ],
+    "checked": "2026-12-23"
+  }
+]
