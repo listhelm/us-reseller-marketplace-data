@@ -8,20 +8,20 @@ CSV and JSON, free to reuse with credit. Maintained by [ListHelm](https://listhe
 
 Buyer pays $8 shipping. No sales tax, store subscription or ads. Clothing or general merchandise. Read November 28, 2026.
 
-| Marketplace | Seller fees | Share of price | Paid out, before the shipping label |
+| Marketplace | Seller fees | Share of price | You keep, if the $8 covers the label |
 | --- | --- | --- | --- |
-| Vinted | $0.00 | 0.0% | $58.00 |
-| Shopify (own store) | $1.98 | 4.0% | $56.02 |
-| Depop | $2.36 | 4.7% | $55.64 |
-| TikTok Shop | $3.48 | 7.0% | $54.52 |
-| Mercari | $5.80 | 11.6% | $52.20 |
-| Etsy | $5.96 | 11.9% | $52.04 |
-| Whatnot | $5.98 | 12.0% | $52.02 |
-| Kidizen | $6.95 | 13.9% | $51.05 |
-| eBay | $8.29 | 16.6% | $49.71 |
-| Walmart Marketplace | $8.70 | 17.4% | $49.30 |
-| Poshmark | $10.00 | 20.0% | $48.00 |
-| Amazon | $10.85 | 21.7% | $47.15 |
+| Vinted | $0.00 | 0.0% | $50.00 |
+| Shopify (own store) | $1.98 | 4.0% | $48.02 |
+| Depop | $2.36 | 4.7% | $47.64 |
+| TikTok Shop | $3.48 | 7.0% | $46.52 |
+| Mercari | $5.80 | 11.6% | $44.20 |
+| Etsy | $5.96 | 11.9% | $44.04 |
+| Whatnot | $5.98 | 12.0% | $44.02 |
+| Kidizen | $6.95 | 13.9% | $43.05 |
+| eBay | $8.29 | 16.6% | $41.71 |
+| Walmart Marketplace | $8.70 | 17.4% | $41.30 |
+| Poshmark | $10.00 | 20.0% | $40.00 |
+| Amazon | $10.85 | 21.7% | $39.15 |
 
 [data/marketplace-fees.csv](data/marketplace-fees.csv) has the same sale at $10, $25, $50, $100 and $250, with every fee line. Method and charts: https://listhelm.com/research/marketplace-fees
 
@@ -138,6 +138,17 @@ Data: [CSV](data/liquidation-buyer-fees.csv), [JSON](data/liquidation-buyer-fees
 All 50 states and DC: the certificate's name and form number, the permit behind it, its cost and whether it expires. A blank cell means the pages we read didn't say.
 
 Data: [CSV](data/resale-certificates-by-state.csv), [JSON](data/resale-certificates-by-state.json). Steps for each state: https://listhelm.com/reseller-taxes/resale-certificate
+
+## Use it in Claude or another AI agent
+
+The same numbers come as an agent skill: ask "what will I keep if this sells for $50 on eBay or Poshmark?" and the agent runs the fee rules instead of guessing. In Claude Code:
+
+```
+/plugin marketplace add listhelm/us-reseller-marketplace-data
+/plugin install reseller-fees@listhelm
+```
+
+For other agents, copy [skills/marketplace-seller-fees](skills/marketplace-seller-fees) into the agent's skills folder. It has [instructions](skills/marketplace-seller-fees/SKILL.md), a small Python [fee calculator](skills/marketplace-seller-fees/scripts/seller_fees.py) and the [tables](skills/marketplace-seller-fees/references/after-the-sale.md) on this page.
 
 ## Corrections
 

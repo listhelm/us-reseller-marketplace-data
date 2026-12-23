@@ -1,0 +1,17 @@
+{
+  "name": "listhelm",
+  "owner": { "name": "ListHelm", "url": "https://listhelm.com" },
+  "description": "Seller fees and rules on US reseller marketplaces, kept by ListHelm.",
+  "plugins": [
+    {
+      "name": "reseller-fees",
+      "source": "./",
+      "description": "Work out and compare seller fees on eBay, Poshmark, Mercari, Depop, Whatnot, Etsy, Amazon and more, with refund, chargeback, ad and payout costs.",
+      "version": "1.0.0",
+      "homepage": "https://listhelm.com/research/marketplace-fees",
+      "repository": "https://github.com/listhelm/us-reseller-marketplace-data",
+      "license": "CC-BY-4.0",
+      "keywords": ["reselling", "ebay", "poshmark", "mercari", "depop", "whatnot", "etsy", "seller-fees"]
+    }
+  ]
+}
